@@ -1,0 +1,89 @@
+{
+  "critic": "r8_critic_a",
+  "verdicts": [
+    {
+      "file": "r8_arena_iphone_dark.png",
+      "winner": "A",
+      "reason": "Option A presents a full-bleed, real, high-contrast mobile instrument with zero text truncation, crisp concentric polygonal geometry, live telemetry badges (RATIO 3:4:5, 96.0 BPM, MARBLES 4 · VOICES 0), and four legible machined rotary knobs. Option B wastes the top third of the frame on marketing copy above a shrunken phone mockup, crams 8 circular icon buttons into the top bar, and leaves most drum-voice labels barely readable.",
+      "option_a_biggest_gap": "Seven stacked rows of flat dark-slate pills compress the central Kinetic Gear Arena vertically to less than a quarter of the viewport height, making the lower control deck feel utilitarian and slightly boxy compared to sculptural hardware.",
+      "option_b_biggest_gap": "Framed as an App Store promotional poster with a shrunken device bezel, severely low-contrast dark drum labels (SNARE, HI HAT, LOW TOM, SNAP, TOM, SIZZLE), and an unlabeled 8-icon bottom dock."
+    },
+    {
+      "file": "r8_arena_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A delivers an unobstructed, genuinely legible warm-ceramic daylight portrait instrument with zero ellipsis truncation, clear dark-brass active states, crisp radial ticks, and four well-spaced machined knobs. Option B is a dark-mode landscape promotional shot with a massive text banner obliterating the lower-left quadrant and half the playable keyboard.",
+      "option_a_biggest_gap": "Against the pale cream dial surface, the thin colored polygon strokes and tiny marbles inside the Kinetic Gear Arena lack depth and luminance punch, and the selected R1 button's muted tan fill recedes next to the high-contrast brown Glass and 3G pills.",
+      "option_b_biggest_gap": "A huge promotional banner ('AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE') blocks the entire bottom-left area and obscures half the keyboard, the rightmost key (F) is clipped mid-key, and there is no light-mode surface at all."
+    },
+    {
+      "file": "r8_arena_ipad_dark.png",
+      "winner": "B",
+      "reason": "Option B provides a complete, immediately operable horological synthesizer with crisp telemetry, a large luminous concentric polygon arena, direct rotary knobs (MOTION, VORTEX, MALLET, DECAY), and clear mode/material selectors. Option A is an ultra-sparse dark sequencer grid with zero visible parameter labels, no tempo or pitch readouts, and unlabeled bottom track icons.",
+      "option_a_biggest_gap": "First-screen instrument completeness is severely lacking: there are no numerical readouts, no labeled knobs or synthesis parameters, and deeper settings are buried behind an unlabeled top-right '...' overflow button.",
+      "option_b_biggest_gap": "The top-right five utility buttons drop their text labels into tiny ambiguous icons, while the four stacked full-width rows of horizontal pill buttons (Glass/Tungsten/Ghost, Triplet/Dipole/Felt, R1–R3, OFF–8G) feel stretched and repetitive across the wide iPad column."
+    },
+    {
+      "file": "r8_arena_ipad_light.png",
+      "winner": "A",
+      "reason": "Option A renders a cohesive, high-contrast light-mode instrument with a generous unobstructed Kinetic Gear Arena, clear typography, zero truncation, and four crisp metallic knobs. Option B remains strictly dark-mode with ultra-low-contrast circular dial markings and unlabeled track controls.",
+      "option_a_biggest_gap": "Horizontal pill rows (Glass/Tungsten/Ghost, R1–R3, OFF–8G) stretch across the wide iPad width with excessive internal whitespace, the R1 active state tint is too subtle, and the top-right five utility buttons are icon-only without labels.",
+      "option_b_biggest_gap": "No light-mode adaptation whatsoever; the dark-on-dark circular dial rings and secondary glyphs under STYLE, TEMPO, and INVERT are nearly invisible, and the bottom track-selector icons lack text labels."
+    },
+    {
+      "file": "r8_luthiery_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B is an unobstructed, authentic physical-modeling acoustics workbench featuring a live Kirchhoff Plate (2, 1) nodal map, S/P strike-pickup markers, M1–M8 modal ratio chips, and an 8-mode isometric waterfall chart with fully intact 0dB/-30/-60 and M1–M8 axis labels. Option A is ruined by a massive promotional overlay covering its lower-left workspace and half the keyboard.",
+      "option_a_biggest_gap": "A giant promotional banner ('AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE') obscures the bottom-left quadrant and half the playable keyboard, and the rightmost key (F) is clipped at the frame edge.",
+      "option_b_biggest_gap": "Vertical density on iPhone is very tight: the 8-mode waterfall plot is compressed into a shallow band with tiny axis typography, and the 4x2 M1–M8 chips plus 4-tab sub-bar (WATERFALL/MALLET LOOP/MATERIALS/DIAGNOSIS) leave minimal breathing room for thumb interaction."
+    },
+    {
+      "file": "r8_luthiery_iphone_light.png",
+      "winner": "B",
+      "reason": "Option B delivers a sharp, unobstructed warm-porcelain light-mode acoustics lab with legible nodal geometry, clean amber/teal accents, and zero axis clipping on the 8-mode waterfall (0dB/-30/-60 and M1–M8 all cleanly visible). Option A is a dark-mode marketing screenshot whose giant pink text overlay covers the bottom-left area and slices off the left edge of the keyboard.",
+      "option_a_biggest_gap": "The massive promotional banner ('EXPRESSIVE SOUND DESIGN ACROSS THREE DIMENSIONS') blocks the lower-left interface and clips the left edge of the keybed ('4' sliced next to E4), with zero light-mode support.",
+      "option_b_biggest_gap": "The 4-item sub-tab bar (WATERFALL, MALLET LOOP, MATERIALS, DIAGNOSIS) is tightly packed horizontally with tiny icons and text, and the compressed vertical height of the waterfall chart makes amplitude differences across M3–M8 subtle."
+    },
+    {
+      "file": "r8_luthiery_ipad_dark.png",
+      "winner": "B",
+      "reason": "Option B excels as a two-column professional acoustic laboratory combining a tall Kirchhoff Plate nodal canvas, M1–M8 modal chips, four machined knobs, an unclipped 8-mode waterfall, a Hertzian contact hysteresis curve with live metrics, smooth sliders, material blueprint cards, and a fault diagnosis drawer. Option A is a sparse flat sequencer grid with dim, low-contrast bottom dials.",
+      "option_a_biggest_gap": "Monotonous flat gray note blocks offer minimal timbral or acoustic richness; the dark circular dial borders and inactive STYLE/TEMPO/INVERT icons have poor contrast, and the bottom track icons are unlabeled.",
+      "option_b_biggest_gap": "The right-column material blueprint cards (density/modulus subtext and SPAN/THICK/DRIFT footer) pack very small monospace typography into tight cells, and the top-right five utility buttons lack text labels."
+    },
+    {
+      "file": "r8_luthiery_ipad_light.png",
+      "winner": "A",
+      "reason": "Option A provides a complete, publication-grade daylight acoustic physics workbench with crisp ink contrast, unclipped 8-mode waterfall axes, a sharp Hertzian contact hysteresis graph, responsive sliders, material cards, and four machined metallic knobs. Option B is a dark-mode promotional shot with a large marketing banner obscuring the left half of its keyboard.",
+      "option_a_biggest_gap": "Secondary telemetry text inside the four contact-metric boxes and the 2x2 material blueprint cards is quite small, and nested light-gray borders around stacked white cards create slightly busy visual framing in the right column.",
+      "option_b_biggest_gap": "A huge promotional banner ('AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE') covers the lower-left keyboard (obscuring P, M, and G1–C3), and the screen provides no light-mode counterpart despite strong hardware knob shading."
+    },
+    {
+      "file": "r8_microtonal_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B is an unobstructed, domain-authentic mobile microtonal and Euclidean resonator workstation with a live E(5, 8) star-polygon cavity, preset pills, rotor injection controls, and an interactive Just Intonation Tonnetz lattice. Option A is compromised by a massive promotional text banner covering the bottom-left quadrant and clipping the keyboard.",
+      "option_a_biggest_gap": "A giant promotional overlay ('EXPRESSIVE SOUND DESIGN ACROSS THREE DIMENSIONS') blocks a large portion of the instrument and clips the left edge of the keyboard ('4' next to E4).",
+      "option_b_biggest_gap": "The bottom row of circular Tonnetz pitch nodes (F#4, C#4, Ab4, Eb4, Bb4) is vertically clipped and sliced off by the bottom edge of the Tonnetz card container, and the stepper header ('PULSES k   5 STEPS n   8 STAR   22%') mis-groups each numeric value visually closer to the following label."
+    },
+    {
+      "file": "r8_microtonal_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A delivers an unobstructed warm-ivory light-mode microtonal and Euclidean workstation with crisp vector geometry and clear triad highlighting. Option B has richly shaded hardware FX knobs, but a giant yellow-on-dark marketing banner covers its lower controls and left keybed, and it offers no light-mode UI.",
+      "option_a_biggest_gap": "The bottom row of Tonnetz lattice nodes (F#4, C#4, Ab4, Eb4, Bb4) is clipped/sliced off at the lower edge of the card, and the 'PULSES k   5 STEPS n   8 STAR   22%' header row suffers from poor visual proximity where values visually drift toward the next column's label.",
+      "option_b_biggest_gap": "A massive promotional banner ('DYNAMIC SOUND-ALTERING EFFECTS AND ARPEGGIATOR') obscures the lower-left and center controls plus the left half of the keyboard, the rightmost key (D) is clipped, and there is no light-mode support."
+    },
+    {
+      "file": "r8_microtonal_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A presents a deeply capable, completely unobstructed two-column microtonal workstation featuring the star-polygon cavity, a fully unclipped Tonnetz lattice, a live Plomp-Levelt roughness curve, historical temperament cards, four machined knobs, and fault drills. Option B is crippled by a massive promotional banner covering the lower-left portion of its keyboard.",
+      "option_a_biggest_gap": "Severe '...' ellipsis truncation hits 5 of the 8 narrow Euclidean preset pills in the left column ('E(3,8) Tresi...', 'E(5,8) Cinqu...', 'E(7,16) Ngba...', 'E(9,16) Ngha...', 'E(11,16) Cre...'), and the 'PULSES k   5 STEPS n   8 STAR   22%' stepper header still mis-groups numeric values next to the adjacent label.",
+      "option_b_biggest_gap": "A giant promotional banner ('AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE') sits directly over the bottom-left keyboard, blocking playable keys and degrading the screen into a marketing ad."
+    },
+    {
+      "file": "r8_microtonal_ipad_light.png",
+      "winner": "A",
+      "reason": "Option A renders a refined, unobstructed daylight microtonal and Euclidean acoustics workstation with strong contrast across the star cavity, full unclipped Tonnetz lattice, shaded Plomp-Levelt dissonance curve, temperament strategies, and four metallic knobs. Option B is dark-mode only and has a huge promotional text overlay blocking the left half of its keyboard.",
+      "option_a_biggest_gap": "Five of the eight narrow 4-column Euclidean preset pills truncate with '...' ('E(3,8) Tresi...', 'E(5,8) Cinqu...', 'E(7,16) Ngba...', 'E(9,16) Ngha...', 'E(11,16) Cre...'), the 'PULSES k   5 STEPS n   8 STAR   22%' header has poor label-to-value proximity, and temperament ratio subtext is very small.",
+      "option_b_biggest_gap": "A huge promotional banner ('EXPRESSIVE SOUND DESIGN ACROSS THREE DIMENSIONS') covers the entire bottom-left quadrant and obscures half the keyboard, with zero light-mode adaptation."
+    }
+  ]
+}

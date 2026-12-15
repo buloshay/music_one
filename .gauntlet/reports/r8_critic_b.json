@@ -1,0 +1,111 @@
+{
+  "critic": "r8_critic_b",
+  "verdicts": [
+    {
+      "file": "r8_soundbox_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B delivers an unobstructed, production-ready portrait iPhone Soundbox & Looper interface with crisp acoustic telemetry, interactive stoneware cistern cutaway, looper transport, and coherent 6-tab navigation, whereas Option A is a landscape promotional screenshot whose lower-left keyboard and bypass switches are blocked by a giant yellow marketing banner.",
+      "option_a_biggest_gap": "Large yellow marketing overlay ('DYNAMIC SOUND-ALTERING EFFECTS AND ARPEGGIATOR') obscures the lower-left keyboard and controls, disqualifying it as a clean production interface.",
+      "option_b_biggest_gap": "In the 'STEREO MASTER · L/R ZERO-CROSS' waveform box, the 'L · WAV', 'R · MIDI', and 'ZERO-CROSS' labels collide with the left and right edges of the waveform trace, and 'WATER 36%' / 'HF DAMP 48%' use flat '-'/'+' steppers rather than tactile rotary dials."
+    },
+    {
+      "file": "r8_soundbox_iphone_light.png",
+      "winner": "B",
+      "reason": "Option B is a genuine portrait iPhone light-mode (Ceramic Daylight) Soundbox & Looper interface with balanced typography, readable acoustic chamber cutaway, and complete transport/tab controls; Option A is a tilted 3D dark-only promotional crop of a step sequencer clipped on all four edges.",
+      "option_a_biggest_gap": "Tilted 3D dark promotional crop with clipped left/right controls and zero light-mode or acoustic chamber functionality.",
+      "option_b_biggest_gap": "'L · WAV', 'R · MIDI', and 'ZERO-CROSS' labels overlap the left and right ends of the 'STEREO MASTER' waveform trace, and 'WATER 36%' / 'HF DAMP 48%' rely on '-'/'+' steppers instead of rotary hardware knobs."
+    },
+    {
+      "file": "r8_soundbox_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A presents an unobstructed dual-column iPad dark-mode Soundbox & Looper workstation pairing cistern Helmholtz/chirp telemetry, 2x2 wall materials, RT60/EDT/C80 6-band decay, and 4 rotary knobs on the left with Looper, XY Morph pad, corner bindings, and drills on the right; Option B's lower keyboard is blocked by a massive magenta marketing banner.",
+      "option_a_biggest_gap": "The 'STEREO MASTER · L/R ZERO-CROSS' waveform box is vertically shallow with 'L · WAV' / 'R · MIDI' / 'ZERO-CROSS' overlapping the waveform edges, and the 4 bottom-left rotary knobs look slightly flat compared to milled hardware dials.",
+      "option_b_biggest_gap": "A massive magenta marketing banner ('EXPRESSIVE SOUND DESIGN ACROSS THREE DIMENSIONS') obscures the lower half of the playable keyboard, turning it into a promotional graphic."
+    },
+    {
+      "file": "r8_soundbox_ipad_light.png",
+      "winner": "A",
+      "reason": "Option A provides a true light-mode iPad dual-column Soundbox & Looper interface with crisp typographic hierarchy, full acoustic chamber metrics, 4 brass knobs, XY Morph pad, and clean 6-tab bar; Option B is dark-only with a giant yellow marketing headline pasted across the bottom keyboard.",
+      "option_a_biggest_gap": "The 'STEREO MASTER · L/R ZERO-CROSS' waveform is vertically cramped with 'L · WAV' / 'R · MIDI' touching the trace, and light-mode card borders and XY morph grid lines have slightly soft contrast against the warm ivory canvas.",
+      "option_b_biggest_gap": "A huge yellow marketing headline banner ('DYNAMIC SOUND-ALTERING EFFECTS AND ARPEGGIATOR') directly obscures the playable keyboard and offers no light-mode interface."
+    },
+    {
+      "file": "r8_dojo_iphone_dark.png",
+      "winner": "A",
+      "reason": "Option A is a dedicated portrait iPhone dark-mode Polyrhythm Dojo with ratio selector pills, polar phase-lock rose, 5-stage mastery strip, wager selector, dual strike pads, and 4 rotary controls; Option B is a tilted 3D promotional piano-roll crop with clipped edges and no polyrhythm training workflow.",
+      "option_a_biggest_gap": "Dual strike pads ('LEFT PAD' / 'RIGHT PAD') have modest vertical touch height for rapid two-thumb iPhone tapping, and the polar rose degree labels ('-90° EARLY', '+90° LATE') are quite small.",
+      "option_b_biggest_gap": "Tilted 3D promotional crop of a step sequencer with clipped edges and angled controls, unusable as an actual iPhone screen and lacking polyrhythm phase-training controls."
+    },
+    {
+      "file": "r8_dojo_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A delivers a crisp portrait iPhone light-mode Polyrhythm Dojo with clear ratio pills, phase-lock polar rose, 5-stage progress, wager row, dual strike pads, and 4 rotary knobs; Option B is a dark-only landscape piano-roll grid with unlabeled icons and zero light-mode or polyrhythm training affordances.",
+      "option_a_biggest_gap": "Dual strike pads ('LEFT PAD' / 'RIGHT PAD') have modest vertical touch height on iPhone and faint inner target circles against the ivory fill, reducing visual prominence during rapid two-thumb tapping.",
+      "option_b_biggest_gap": "Dark-only landscape piano-roll screen with zero text labels, no pitch/time markings, and no polyrhythm training or light-mode support."
+    },
+    {
+      "file": "r8_dojo_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A provides a complete dual-column iPad dark-mode Polyrhythm Dojo combining polar phase-lock rose, dual strike pads, and phase pulse grid with Murphy-Brier calibration, FSRS v4.5 mastery, 16 archetypes, rotary knobs, and fault drills; Option B has a giant yellow marketing banner covering the lower keyboard.",
+      "option_a_biggest_gap": "Pronounced left/right column vertical imbalance leaves a large empty dark void beneath 'Begin Stage 1 · Sync' on the left while the right column is densely stacked with five cards; the dual strike pads could expand vertically into that unused space.",
+      "option_b_biggest_gap": "Giant yellow marketing text banner ('DYNAMIC SOUND-ALTERING EFFECTS AND ARPEGGIATOR') covers the lower keyboard, obscuring functional keys."
+    },
+    {
+      "file": "r8_dojo_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B delivers a genuine light-mode iPad dual-column Polyrhythm Dojo with clean typography, polar phase-lock visualization, dual strike pads, Murphy-Brier calibration, FSRS v4.5 telemetry, and fault drills; Option A is a skewed dark-only promotional piano-roll graphic clipped on all edges.",
+      "option_a_biggest_gap": "Skewed dark-only promotional crop with clipped edges and no usable iPad light-mode interface or polyrhythm training tools.",
+      "option_b_biggest_gap": "Pronounced two-column vertical imbalance leaves a large empty cream void below 'Begin Stage 1 · Sync' on the left while the right column packs five dense panels, and the light-mode dual strike pad borders have subdued contrast."
+    },
+    {
+      "file": "r8_vault_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B is a purpose-built portrait iPhone dark-mode Horology Vault with 4 sub-tabs, search, category chips, active mechanism summary, and structured mechanism cards; Option A is an unlabeled dark landscape piano-roll grid with no preset catalog or portrait layout.",
+      "option_a_biggest_gap": "Unlabeled dark landscape piano-roll sequencer with zero preset library, search, metadata, or portrait iPhone adaptation.",
+      "option_b_biggest_gap": "The 2-row category filter chips plus the 'ACTIVE #01' summary banner consume nearly half the viewport above the list, leaving only two full mechanism cards visible while '#03 Neuchatel Guilloche' is clipped mid-card above the bottom rail."
+    },
+    {
+      "file": "r8_vault_iphone_light.png",
+      "winner": "B",
+      "reason": "Option B delivers a crisp portrait iPhone light-mode Horology Vault with readable search/filter controls, active mechanism readout, and structured catalog cards; Option A is a dark-only landscape step sequencer with no light-mode theme or preset library.",
+      "option_a_biggest_gap": "Dark-only landscape step-sequencer layout with no light-mode palette, no portrait iPhone layout, and no preset vault or search/filter management.",
+      "option_b_biggest_gap": "Stacked header, 2-row filter chips, and active-mechanism summary consume over half the vertical space, leaving only two complete cards above the fold while '#03 Neuchatel Guilloche' is clipped mid-card above the bottom tab bar."
+    },
+    {
+      "file": "r8_vault_ipad_dark.png",
+      "winner": "B",
+      "reason": "Option B presents a clean iPad dark-mode Horology Vault with 4 sub-tabs, search + 'Save Current', single-row category chips, active mechanism header, and a complete 2-column grid of 10 mechanism cards above the bottom rail; Option A is a tilted 3D promotional piano-roll graphic clipped on all edges.",
+      "option_a_biggest_gap": "Skewed 3D marketing crop with clipped edges and no preset library, filtering, or vault management workflow.",
+      "option_b_biggest_gap": "The 10-card 2-column grid relies on identical-scale subtle wireframe emblems and muted subtitle text, making visual differentiation across mechanisms somewhat uniform at a glance."
+    },
+    {
+      "file": "r8_vault_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B provides a crisp iPad light-mode Horology Vault with single-row category filtering, active mechanism summary, and a well-aligned 2-column grid of 10 mechanism cards; Option A is an unlabeled dark-only landscape piano-roll grid with no light mode or catalog capabilities.",
+      "option_a_biggest_gap": "Dark-only piano-roll step grid with zero labels, zero light-mode contrast, and zero preset library or catalog capabilities.",
+      "option_b_biggest_gap": "The 10-card 2-column grid uses muted hairline borders and soft ivory-on-ivory card fills, making secondary metadata pills ('TEMPO 96 BPM', 'VOICES 3 ROTORS', 'TOURBILLON') feel slightly low-contrast against the daylight background."
+    }
+  ],
+  "observatory_qa": [
+    {
+      "file": "observatory_iphone_dark.png",
+      "status": "pass",
+      "biggest_gap": "Inside 'RK4 LIMIT-CYCLE PHASE PORTRAIT', the cyan limit-cycle ellipse stroke directly intersects all four axis tick labels ('-5.85 rad', '+5.85 rad', '+115 s-1', '-115 s-1'), partially slicing the digits; additionally, the horizontal wing strip ('Luthier') and escapement card ('Medieval Crown-Whe') clip at the right scroll edge without a subtle scroll-fade cue, and regulation sliders sit below the initial fold."
+    },
+    {
+      "file": "observatory_iphone_light.png",
+      "status": "pass",
+      "biggest_gap": "Inside 'RK4 LIMIT-CYCLE PHASE PORTRAIT', the dark teal ellipse stroke cuts directly across the four axis tick labels ('-5.85 rad', '+5.85 rad', '+115 s-1', '-115 s-1'), hurting legibility of the numeric extremes; the horizontal wing ('Luthier') and atlas ('Medieval Crown-Whe') strips also terminate abruptly at the right viewport edge without a fade hint."
+    },
+    {
+      "file": "observatory_ipad_dark.png",
+      "status": "pass",
+      "biggest_gap": "Inside 'RK4 LIMIT-CYCLE PHASE PORTRAIT', the cyan ellipse stroke collides directly with all four axis labels ('-5.85 rad', '+5.85 rad', '+115 s-1', '-115 s-1'); furthermore, wrapping the three footer pills ('Airy +7.70 s/d', 'Terminal -42.01 s/d', 'Poise +1.59 s/d') onto two rows makes the RK4 card taller than the adjacent 'BREGUET-PHILLIPS OVERCOIL SPIRAL' card, creating an uneven bottom edge between the side-by-side panels."
+    },
+    {
+      "file": "observatory_ipad_light.png",
+      "status": "pass",
+      "biggest_gap": "Inside 'RK4 LIMIT-CYCLE PHASE PORTRAIT', the dark teal ellipse stroke slices directly through the '-5.85 rad', '+5.85 rad', '+115 s-1', and '-115 s-1' axis labels; additionally, the 2-row wrapped footer pills make the RK4 card taller than the neighboring 'BREGUET-PHILLIPS OVERCOIL SPIRAL' card (uneven bottom alignment), and the un-filled right tracks of the custom brass sliders have relatively subtle contrast against the warm ivory panel."
+    }
+  ]
+}

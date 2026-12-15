@@ -1,0 +1,18 @@
+{
+  "production_files": 268,
+  "production_total_lines": 103576,
+  "production_code_lines": 82939,
+  "test_files": 19,
+  "test_total_lines": 3599,
+  "combined_lines": 107175,
+  "type_cn_doc_pct": 100.0,
+  "pub_member_cn_doc_pct": 100.0,
+  "duplicate_ratio_pct": 1.56,
+  "stub_files": [],
+  "ui_cjk_leaks": [],
+  "unchecked_sendables": [],
+  "silent_try_optionals": [],
+  "forbidden_identifiers": [],
+  "missing_type_docs": [],
+  "missing_pub_docs": []
+}

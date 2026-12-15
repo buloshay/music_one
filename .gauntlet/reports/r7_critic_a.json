@@ -1,0 +1,89 @@
+{
+  "critic": "r7_critic_a",
+  "verdicts": [
+    {
+      "file": "r7_arena_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B 是真正满屏可交互的暗色专业仪表界面，顶部五键清晰无省略号截断，中央同心表盘与多边形几何锐利，材质/谐波/旋钮功能完整；而 Option A 仅为带巨幅宣传文案的手机样机营销图，缺乏真实仪器控制区。",
+      "option_a_biggest_gap": "纯粹是带宣传文案（Polymers you can see.）的手机样机营销图，画面缺乏任何真实可交互的旋钮、参数或走带控制，四周留白过大，不具备完整乐器首屏功能。",
+      "option_b_biggest_gap": "底部控制面板纵向严重挤压：MOTION / VORTEX / MALLET / DECAY 四个旋钮标题直接压在上方 OFF / 3G / 4G / 5G / 6G 按钮的下边框上（尤其是 VORTEX 与高亮金色 3G 胶囊发生明显撞字重叠），且旋钮下方读数（1.00x、75%、62%、2.40 s）直接骑压在卡片底边框线上。"
+    },
+    {
+      "file": "r7_arena_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A 真实呈现高对比度的暖羊皮纸浅色精密乐器界面，表盘刻度清晰、层级分明且无遮挡；而 Option B 彻底违背浅色模式要求（实为暗色界面），且被巨幅营销文案和手机外框占据近半画面。",
+      "option_a_biggest_gap": "底部参数区纵向排版失控：MOTION / VORTEX / MALLET / DECAY 标签与上一排 OFF / 3G / 4G / 5G / 6G 按钮底边严重重叠（VORTEX 直接叠在深棕色 3G 按钮底缘），底部数值 1.00x / 75% / 62% / 2.40 s 也骑压在卡片外框底线上。",
+      "option_b_biggest_gap": "彻底偏离浅色模式要求（实为深色界面），且外层被巨大的营销标语（Rotate a loop. Find a new groove.）和手机边框占据近半面积，顶部圆形图标排布拥挤，参数列表样式平庸缺乏高级精密乐器质感。"
+    },
+    {
+      "file": "r7_arena_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A 是完整、平直、开箱即用的 iPad 暗色精密仪表，顶部按钮无截断，表盘锐利、下方矩阵与旋钮间距宽松无重叠；而 Option B 是斜向 3D 透视渲染的营销展示图，暗部控件对比度极低且边缘裁切。",
+      "option_a_biggest_gap": "中部表盘区域左右两侧留出大片纯黑空洞，大屏空间利用率偏低，下方材质与谐波按钮被拉成极宽的扁平长条；底部四颗旋钮尺寸偏小，机械加工纹理与刻度立体感偏弱。",
+      "option_b_biggest_gap": "属于斜向透视渲染的营销展示图而非真实可用的 iPad 平面界面；底部 STYLE / TEMPO / START 等旋钮区域对比度极低、暗部糊成一片，且左右两侧轨道边缘被透视裁切，缺少清晰数值读数。"
+    },
+    {
+      "file": "r7_arena_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B 呈现出高对比度、清晰锐利的浅色 iPad 仪器界面，顶部栏、表盘、模式条与底部旋钮无重叠无截断；而 Option A 完全是深灰底色而非浅色模式，且仅展示极简音符网格，缺乏任何核心仪器参数控制。",
+      "option_a_biggest_gap": "完全不是浅色模式（整屏深灰底色），界面仅展示极简音符网格与几条竖直播放头，缺少核心音色、调律、物理或调制参数面板，功能密度过低且顶部/底部缺乏清晰文字标识。",
+      "option_b_biggest_gap": "表盘画布左右两侧留白过多，下方 R1 / R2 / R3 与材质按钮在宽屏下被过度拉伸成超宽扁平胶囊，缺乏 iPad 多栏工作台的信息组织感；底部四颗旋钮偏小且浅色阴影立体感略显单薄。"
+    },
+    {
+      "file": "r7_luthiery_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B 是高信息密度的专业暗色声学制琴实验室（Kirchhoff Plate 节线图、M1–M8 模态比值、Snap Node/Strike 操作与瀑布图），界面真实无广告；Option A 则是带巨幅宣传语的手机样机营销图，仅展示通用循环步进列表。",
+      "option_a_biggest_gap": "外层被巨大的宣传文案（Rotate a loop. Find a new groove.）和手机外框占据近半面积，并非真实满屏仪器界面，且内容只是基础步进循环参数列表，缺乏任何声学/制琴物理模型视觉反馈。",
+      "option_b_biggest_gap": "底部 8-MODE ISOMETRIC WATERFALL 瀑布图被底部导航栏硬生生腰斩裁切，纵轴底端刻度（-60 dB）与横轴 M1–M8 模态标签全部被切掉不可见；此外 WATERFALL / MALLET LOOP / MATERIALS / DIAGNOSIS 四个切换标签内边距略显局促。"
+    },
+    {
+      "file": "r7_luthiery_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A 是干净、高对比度的暖纸色竖屏浅色物理建模制琴界面，顶部栏无省略号、节线与模态控制齐全；Option B 不仅完全是暗色横屏图，底部还被巨幅营销横幅直接挡住半个琴键。",
+      "option_a_biggest_gap": "底部 8-MODE ISOMETRIC WATERFALL 频谱图被底栏硬生生截断腰斩，底部的 -60 dB 刻度与 M1–M8 横轴标注彻底丢失，首屏未能完整呈现该核心图表。",
+      "option_b_biggest_gap": "完全不符合浅色模式且为横屏构图，底部更被巨大的营销遮挡浮层（AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE）直接盖住左侧琴键与视觉区，严重破坏真实仪器的完整度。"
+    },
+    {
+      "file": "r7_luthiery_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A 充分发挥 iPad 空间构建双栏暗色声学工作台，左侧节线图/模态/旋钮与右侧瀑布图/滞回曲线/滑块/诊断抽屉布局完整、读数精准；Option B 几乎只有空旷的深灰音符网格，缺乏任何参数与声学反馈。",
+      "option_a_biggest_gap": "右下角 24 LUTHIERY MATERIALS & SI BLUEPRINT 横向材质卡片条存在明显的右缘偷窥与半截裁切（第三张卡片 Western... 被硬切在右边界且文字残缺）；此外左栏底部的四颗旋钮尺寸偏小，右栏诊断抽屉 L01–L07 右侧留白不均。",
+      "option_b_biggest_gap": "画面几乎只有空旷的深灰音符网格和数条彩色竖线，缺少任何旋钮、数值读数、声学图谱或参数调节面板，首屏仪器信息密度和可操作性严重不足。"
+    },
+    {
+      "file": "r7_luthiery_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B 是布局严谨、层次清晰的双栏浅色专业声学制琴界面，图表与物理读数完整；Option A 完全是暗色界面（违背浅色要求），且底部暗灰旋钮对比度差、上方网格信息密度偏低。",
+      "option_a_biggest_gap": "完全不是浅色模式（全屏深黑底色），底部 STYLE / TEMPO / INVERT 等旋钮区域暗部对比度偏低，且上方占据七成面积的音符网格信息密度远低于专业仪器标准。",
+      "option_b_biggest_gap": "右下角 24 LUTHIERY MATERIALS & SI BLUEPRINT 卡片条存在右缘偷窥截断（第三张 Western... 卡片被硬切半截）；同时浅色纸面底色下，左侧板面网格线及 L01–L07 按钮描边对比度偏淡，旋钮金属立体感偏轻。"
+    },
+    {
+      "file": "r7_microtonal_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B 是无遮挡的原生竖屏暗色微音程与欧几里得音律工作站，涵盖星形腔体、步进控制、Tonnetz 音网与精确误差读数；Option A 则是带巨幅营销横幅遮挡琴键的横屏宣传图。",
+      "option_a_biggest_gap": "横屏营销图而非原生竖屏手机界面，底部巨大的广告横幅（AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE）直接遮挡了半个琴键和左下视口，破坏真实操作完整度。",
+      "option_b_biggest_gap": "欧几里得预设条右侧存在明显的右缘偷窥截断（当前高亮的金色胶囊 E(5,8)... 被硬切在右边界且名称不全）；同时底部 Tonnetz 音网节点圆圈内分数字体极小且拥挤，E(5, 8) 腔体图尺寸也偏小。"
+    },
+    {
+      "file": "r7_microtonal_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A 提供高对比度的暖羊皮纸浅色竖屏微音程仪表，完整展示欧几里得腔体与 Tonnetz 音网，无任何营销遮挡；Option B 完全是暗色横屏营销图，且底部被巨幅玫红色广告浮层挡住琴键。",
+      "option_a_biggest_gap": "预设胶囊条右缘偷窥明显，当前选中的棕金色 E(5,8)... 胶囊被右边框直接截断且文字残缺；底部 Tonnetz 网格圆点内分数字体过小过密，在手机小屏上阅读吃力。",
+      "option_b_biggest_gap": "彻底违背浅色模式（全屏暗色界面）且为横屏构图，底部硕大的玫红色宣传横幅（EXPRESSIVE SOUND DESIGN ACROSS THREE DIMENSIONS）直接遮挡琴键与底层视口。"
+    },
+    {
+      "file": "r7_microtonal_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A 是专业级双栏暗色微音程与欧几里得律制工作台，同屏融合星形腔体、不协和度粗糙曲线、历史律制卡片、Tonnetz 音网与四颗旋钮；Option B 仅是低对比度的音符网格加昏暗旋钮，无微音程仪器深度。",
+      "option_a_biggest_gap": "左右两栏同时存在明显的右缘偷窥裁切：左栏当前选中的金色预设 E(5,8)... 被右缘硬切半截，右栏 11 WORLD & HISTORICAL TEMPERAMENT STRATEGIES 第二张卡片 7-Limit Septimal Just... 也被右缘截断淡出；此外两栏底部与底栏之间留有较大片黑底空洞。",
+      "option_b_biggest_gap": "底部 STYLE / TEMPO / INVERT 等旋钮区域暗部对比度极低、刻度几近隐身，上方音符网格信息密度单薄，缺乏任何微音程、音律或声学分析功能与精密读数。"
+    },
+    {
+      "file": "r7_microtonal_ipad_light.png",
+      "winner": "A",
+      "reason": "Option A 呈现清晰、克制且高信息密度的浅色双栏 iPad 微音程工作台，文字与曲线锐利、功能无遮挡；Option B 完全是暗色营销图，底部巨幅宣传横幅直接盖住左侧键盘区域。",
+      "option_a_biggest_gap": "存在两处明显的右缘偷窥截断：左栏高亮预设 E(5,8)... 与右栏 7-Limit Septimal Just... 律制卡片均在右边界被半截切掉；此外左下 Tonnetz 圆点内比率文字偏小，两栏底部与导航栏之间也留有未利用的空白带。",
+      "option_b_biggest_gap": "完全不符合浅色模式（全屏深黑 UI），且底部被硕大的广告文案浮层（AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE）直接遮挡琴键，缺乏真实无遮挡的仪器完整度。"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+// SigningConfig.xcconfig — Centralized Cleanroom Signing & Bundle Configuration for PolyBox
+POLYBOX_BUNDLE_PREFIX = com.polybox.horology
+POLYBOX_APP_GROUP_ID = group.com.polybox.horology.shared
+POLYBOX_MARKETING_VERSION = 1.0.0
+POLYBOX_BUILD_NUMBER = 1
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic

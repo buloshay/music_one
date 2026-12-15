@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — PolyBox: Horological Studio</title>
+  <meta name="description" content="Official Privacy Policy for PolyBox: Horological Studio (Data Not Collected, 100% Offline Audio & Physics Synthesis).">
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --surface: #fbf8f2;
+      --surface-elevated: #ffffff;
+      --border: #d8cebe;
+      --ink: #1e1b18;
+      --ink-muted: #5c544b;
+      --accent: #8c5a14;
+      --accent-soft: rgba(140, 90, 20, 0.10);
+      --teal: #1d6b61;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111215;
+        --surface: #181a1f;
+        --surface-elevated: #1f2229;
+        --border: #2c313b;
+        --ink: #f1ece3;
+        --ink-muted: #aba397;
+        --accent: #e0b05e;
+        --accent-soft: rgba(224, 176, 94, 0.12);
+        --teal: #62c4b4;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 22px;
+    }
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+    }
+    nav a.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    h1 {
+      margin: 6px 0 8px;
+      font-size: clamp(24px, 4vw, 32px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: var(--accent-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+      color: var(--ink);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .highlight { border-left: 4px solid var(--teal); }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <span class="badge">PolyBox · Horological Studio</span>
+        <nav aria-label="Primary Navigation">
+          <a href="./">Overview</a>
+          <a href="./privacy.html" class="active">Privacy Policy</a>
+          <a href="./support.html">Support &amp; FAQ</a>
+        </nav>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 13, 2026 &nbsp;|&nbsp;
+        <strong>Targets:</strong> <code>PolyBox</code> (<code>com.polybox.horology</code>),
+        <code>PolyBox Horology AUv3</code> (<code>com.polybox.horology.auv3</code>),
+        <code>PolyBox Horology Widget Extension</code> (<code>com.polybox.horology.widget</code>)
+      </p>
+    </header>
+
+    <section class="card highlight">
+      <h2>Overview</h2>
+      <p>
+        PolyBox is a 100% offline physical-modeling acoustic synthesizer, horological polyrhythm workstation, and ear-training instrument. Protecting user privacy is built directly into the architecture:
+        <strong>PolyBox does not collect, store, transmit, sell, or share any personal data.</strong>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Data Collection &amp; Network Usage</h2>
+      <ul>
+        <li><strong>Data Collected:</strong> None (<code>Data Not Collected</code> in App Store Connect).</li>
+        <li><strong>Third-Party Analytics / Crash Reporting / Ads / SDKs:</strong> None. PolyBox embeds zero third-party SDKs, telemetry frameworks, advertising identifiers (IDFA), or tracking libraries.</li>
+        <li><strong>Internet &amp; Server Transmission:</strong> PolyBox makes no external network requests and requires no user account, login, or cloud backend. All DSP synthesis, modal physics, audio recording, loop export (WAV/MIDI), FSRS spaced-repetition ledgers, and custom presets stay strictly on your device.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Local Storage &amp; App Group Sharing</h2>
+      <ul>
+        <li>Custom horological mechanism presets, practice mastery metrics (FSRS stability/Brier scores), and active widget telemetry snapshots are saved locally inside the user's app sandbox and shared local App Group container (<code>group.com.polybox.horology.shared</code>) strictly so your Home Screen widgets display accurate offline status.</li>
+        <li>Exported <code>.pbx</code> binary preset files, <code>.wav</code> stereo loops, and <code>.mid</code> Format-1 MIDI files are written only when explicitly initiated by the user via system Share or File Exporter sheets.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Apple Required Reason API Declaration (<code>PrivacyInfo.xcprivacy</code>)</h2>
+      <p>In full compliance with Apple App Store Privacy Manifest guidelines:</p>
+      <ul>
+        <li><strong><code>PolyBoxHost</code> (<code>Sources/Resources/PrivacyInfo.xcprivacy</code>):</strong> <code>NSPrivacyTracking</code>: <code>false</code>; <code>NSPrivacyCollectedDataTypes</code>: empty (<code>Data Not Collected</code>); <code>NSPrivacyAccessedAPITypes</code> declares <code>NSPrivacyAccessedAPICategorySystemBootTime</code> (<code>35F9.1</code>) solely to seed the deterministic local <code>SplitMix64</code> pseudo-random generator using <code>ProcessInfo.processInfo.systemUptime</code> for non-tracking physics initialization and jittering.</li>
+        <li><strong><code>PolyBoxAUv3</code> (<code>PolyBoxAUv3/PrivacyInfo.xcprivacy</code>) &amp; <code>PolyBoxWidgetExtension</code> (<code>WidgetExtension/PrivacyInfo.xcprivacy</code>):</strong> <code>NSPrivacyTracking</code>: <code>false</code>; <code>NSPrivacyCollectedDataTypes</code>: empty; <code>NSPrivacyAccessedAPITypes</code>: empty (zero restricted Required Reason APIs invoked inside either extension).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Children's Privacy</h2>
+      <p>
+        PolyBox does not knowingly collect personal information from anyone, including children under 13 (or the applicable age in your jurisdiction), because no personal data is collected at all.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>
+        For support, App Review inquiries, or questions about this policy, visit the
+        <a href="./support.html">PolyBox Technical Support page</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 PolyBox Horology Studio &nbsp;·&nbsp; <a href="./">Overview</a> &nbsp;·&nbsp; <a href="./support.html">Support</a>
+    </footer>
+  </div>
+</body>
+</html>

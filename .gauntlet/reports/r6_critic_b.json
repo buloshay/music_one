@@ -1,0 +1,111 @@
+{
+  "critic": "r6_critic_b",
+  "verdicts": [
+    {
+      "file": "r6_soundbox_iphone_dark.png",
+      "winner": "A",
+      "reason": "Option A delivers immediate flagship synthesizer authority with a luminous 3D orb-path centerpiece, sculpted metallic hardware controls, and clean top-bar typography. Option B packs too many small bordered boxes into a narrow portrait column, truncates its top-bar preset title, and clips its bottom-right material card.",
+      "option_a_biggest_gap": "A large promotional text banner obscures the bottom-left third of the keyboard and lower visualizer bezel, while the right-hand grey-on-grey control slabs have cramped labels.",
+      "option_b_biggest_gap": "The five right-side icon buttons squeeze the top-bar title into '01 · Kyoto Tourbill...' (and compress 'RATIO 3 : .. · 5-Just'), the bottom-right material card clips 'Polished Sterling Pocket Hunte' at the edge, and the looper waveform lane looks flat and empty."
+    },
+    {
+      "file": "r6_soundbox_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A commands far stronger visual hierarchy, depth, and tactile pro-audio craft with its glowing 3D spherical lattice and crisp hardware controls, whereas Option B suffers from top-bar title truncation, clipped material cards, and washed-out secondary typography on pale parchment.",
+      "option_a_biggest_gap": "The marketing overlay blocks the lower-left keyboard and screen edge, and the interface is dark-only without an adaptive light palette.",
+      "option_b_biggest_gap": "Top-bar title is truncated to '01 · Kyoto Tourbill...' by five icon buttons, 'Polished Sterling Pocket Hunte' clips at the right edge, and light-mode secondary labels ('L · WAV', 'R · MIDI', 'ZERO-CROSS BOUNCE READY', inactive tabs) have weak contrast over cream."
+    },
+    {
+      "file": "r6_soundbox_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A provides a focused, full-bleed piano-roll canvas with vibrant multi-playhead indicators and generous, uncluttered bottom rotary/slider controls. Option B splits the screen into a dense two-column wall of ~8 competing telemetry boxes with clipped horizontal cards and tiny micro-labels.",
+      "option_a_biggest_gap": "The minimalist dark rotary control rings have low border contrast, and the bottom playhead transport icons lack text labels or preset context.",
+      "option_b_biggest_gap": "Horizontal strips clip at the right edge ('Polished Sterling Pocket Hunte' and '#02 · Geneva Minute Repeater'), the looper waveform track appears empty, and tiny micro-labels ('5.5s 125 500 2k 4k', 'L · WAV', 'R · MIDI') crowd the two-column dashboard."
+    },
+    {
+      "file": "r6_soundbox_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B projects unmistakable pro-instrument stature with a dramatic 3D glowing orb canvas, full right-hand PATH/ORBIT control rack, and full-width performance keyboard. Option A reads like a flat, tightly packed light-mode form with clipped horizontal strips and low-contrast micro-text.",
+      "option_a_biggest_gap": "Horizontal preset strips clip at the right edge ('Polished Sterling Pocket Hunte', '#02 · Geneva Minute Repeater'), secondary labels ('L · WAV', 'R · MIDI', RT60 axis ticks) wash out on cream, and eight boxed modules crowd the canvas with narrow gutters.",
+      "option_b_biggest_gap": "The promotional text banner covers the left third of the keyboard, and the dark metallic ORBIT sidebar contains small low-contrast parameter labels ('X AMT', 'Y AMT', 'Z AMT')."
+    },
+    {
+      "file": "r6_dojo_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B has dramatically higher visual polish, dimensionality, and pro-synth presence with its glowing 3D orb lattice and tactile rotary/segmented controls. Option A looks cramped in portrait mode, truncating its top-bar title and displaying a tiny, empty polar radar above stacked micro-buttons.",
+      "option_a_biggest_gap": "Five top-bar icon buttons squeeze the title into '01 · Kyoto Tourbill...' and compress 'RATIO 3 : .. · 5-Just', the polar phase radar is small and devoid of active visual data, and stage pills ('1.PRE' through '5.FSRS') use tiny cramped micro-typography.",
+      "option_b_biggest_gap": "The large marketing banner obscures the lower-left keyboard and visualizer bezel, and the right-hand controls are dense grey slabs with tight vertical spacing."
+    },
+    {
+      "file": "r6_dojo_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A's five color-coded vertical FX channel strips with large sculpted knobs and clear contrast immediately read as a studio-grade hardware rack. Option B suffers from top-bar title truncation, faint low-contrast micro-text on cream, and a utilitarian box-stacked layout.",
+      "option_a_biggest_gap": "A yellow promotional banner covers the bottom-left channel toggles and keyboard keys, and the interface offers no light-mode adaptation.",
+      "option_b_biggest_gap": "Top-bar title truncates to '01 · Kyoto Tourbill...' due to five icon buttons, and inactive pills/micro-labels ('9:8', 'WAGER', 'STRIKES 0', '±180°', '2.SYNC'–'5.FSRS') look washed out on pale beige."
+    },
+    {
+      "file": "r6_dojo_ipad_dark.png",
+      "winner": "B",
+      "reason": "Option B delivers cohesive pro-synthesizer visual authority with a commanding 3D focal visualizer and clean hardware hierarchy. Option A suffers from severe layout imbalance between oversized empty tap pads on the left and cramped academic analytics cards with clipped text on the right.",
+      "option_a_biggest_gap": "Giant mostly-empty LEFT/RIGHT tap pads create awkward dead space against cramped right-column micro-typography, and the archetype card clips 'Chopin & West African 4:3 Cross-P...' at the right edge.",
+      "option_b_biggest_gap": "The promotional text overlay obscures the left third of the keyboard, and the lower-right ORBIT section has small low-contrast grey labels ('X AMT', 'Y AMT', 'Z AMT')."
+    },
+    {
+      "file": "r6_dojo_ipad_light.png",
+      "winner": "A",
+      "reason": "Option A's luminescent 3D spherical lattice, crisp hardware controls, and full keyboard carry far greater visual impact and craft than Option B's imbalanced light-mode analytics layout with clipped card text and faint gridlines.",
+      "option_a_biggest_gap": "A large pink marketing banner blocks the bottom-left third of the keyboard, and the UI is dark-only with dense small labels in the ORBIT rack.",
+      "option_b_biggest_gap": "Oversized empty tap pads unbalance the left column against dense right-column statistical cards, 'Chopin & West African 4:3 Cross-P...' clips at the right edge, and fine chart lines and micro-labels ('BS 0.062', 'S 0.0d · D 3.2') lose contrast on warm parchment."
+    },
+    {
+      "file": "r6_vault_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B stands out with five color-coded studio FX channel strips, tactile rotary knobs, and strong visual hierarchy, whereas Option A has top-bar title truncation, clipped category pills, and reads as a generic dark preset list.",
+      "option_a_biggest_gap": "Five right-side icon buttons truncate the top-bar title to '01 · Kyoto Tourbill...' (and squeeze 'RATIO 3 : .. · 5-Just'), the category strip clips 'Eu...' at the right edge, and the screen lacks focal instrument presence.",
+      "option_b_biggest_gap": "The yellow promotional banner covers the bottom-left controls and keyboard keys, and no preset library or browsing context is visible."
+    },
+    {
+      "file": "r6_vault_iphone_light.png",
+      "winner": "B",
+      "reason": "Option B's crisp multi-playhead piano-roll geometry and sleek dark studio aesthetic feel like a flagship creative instrument, whereas Option A has top-bar title truncation, clipped filter pills, and reads like a plain light-mode catalog list.",
+      "option_a_biggest_gap": "Top-bar title is truncated to '01 · Kyoto Tourbill...' by five icon buttons, the filter pill bar clips 'Eu...' at the right edge, and the light parchment preset cards look utilitarian with muted secondary badges.",
+      "option_b_biggest_gap": "The tilted isometric marketing angle reduces legibility and crops the interface edges, while the dark rotary control rings have very subtle contrast."
+    },
+    {
+      "file": "r6_vault_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A commands immediate flagship audio-app stature with its glowing 3D orb centerpiece, tactile control sidebar, and performance keyboard, beating Option B's repetitive two-column grid of dark rectangular preset cards.",
+      "option_a_biggest_gap": "The promotional text banner obscures the bottom-left third of the keyboard, and the right-hand ORBIT knob labels ('X AMT', 'Y AMT', 'Z AMT') are small and low-contrast.",
+      "option_b_biggest_gap": "A flat two-column grid of twelve nearly identical dark cards lacks focal visual hierarchy, and the bottom row ('#11', '#12') is clipped behind the bottom tab bar with faded 'Engage' buttons."
+    },
+    {
+      "file": "r6_vault_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B's five color-coded FX channel strips with live green waveform/step displays and sculpted knobs deliver far superior studio-instrument presence compared to Option A's flat light-mode preset directory.",
+      "option_a_biggest_gap": "Twelve uniform cream-and-white cards read as a utilitarian database rather than a precision instrument, bottom cards '#11'–'#12' clip behind the tab bar, and inactive tabs ('Lessons', 'CoreMIDI', 'Backup') and 'TOURBILLON' badges have soft low-contrast grey text.",
+      "option_b_biggest_gap": "The yellow marketing banner blocks the left third of the keyboard, and the interface lacks an adaptive light theme."
+    }
+  ],
+  "observatory_qa": [
+    {
+      "file": "observatory_iphone_dark.png",
+      "status": "fail",
+      "biggest_gap": "Severe top-bar crowding causes dual ellipsis truncation on both the main title ('POLYBOX SCIENTIFIC OBSE...') and subtitle ('Observatory Ready · 22-Subs...'), while the '19/22 BENCH' pill wraps awkwardly onto two lines next to '× CLOSE'; additionally, the RK4 phase portrait and Breguet-Phillips spiral render as visibly coarse, faceted low-vertex polylines."
+    },
+    {
+      "file": "observatory_iphone_light.png",
+      "status": "fail",
+      "biggest_gap": "Exact same top-bar crowding failure as dark mode: both the header ('POLYBOX SCIENTIFIC OBSE...') and subtitle ('Observatory Ready · 22-Subs...') truncate with '...', and the '19/22 BENCH' badge wraps awkwardly across two lines squeezed beside '× CLOSE'; the RK4 and Breguet-Phillips curves are also visibly faceted polylines."
+    },
+    {
+      "file": "observatory_ipad_dark.png",
+      "status": "pass",
+      "biggest_gap": "The footer telemetry under 'RK4 LIMIT-CYCLE PHASE PORTRAIT' wraps unevenly across two lines ('Airy +7.70 / s/d', 'Terminal / -42.01 s/d', 'Poise +1.59 / s/d'), both scientific plots render as visibly faceted low-vertex polylines rather than smooth curves, and the regulation bench uses oversized generic white iOS slider thumbs."
+    },
+    {
+      "file": "observatory_ipad_light.png",
+      "status": "pass",
+      "biggest_gap": "The RK4 footer metrics wrap awkwardly across two lines ('Airy +7.70 / s/d', 'Terminal / -42.01 s/d', 'Poise +1.59 / s/d'), the RK4 ellipse and Breguet-Phillips spiral are visibly coarse faceted polylines, and the default bright-white iOS slider thumbs sit on a very faint inactive track against the cream card background."
+    }
+  ]
+}

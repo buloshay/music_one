@@ -1,0 +1,111 @@
+{
+  "critic": "r7_critic_b",
+  "verdicts": [
+    {
+      "file": "r7_soundbox_iphone_dark.png",
+      "winner": "A",
+      "reason": "Option A presents a complete, unobstructed iPhone portrait acoustic and looper workstation with clean top-bar hierarchy, legible telemetry (Helmholtz 37 Hz, RT60 1.27s), and accessible controls; Option B is compromised by a massive promotional banner covering the bottom-left keyboard and lower controls.",
+      "option_a_biggest_gap": "The looper waveform strip is cramped with the '4-BAR ZERO-CROSS SEAM <1e-4' badge overlapping the waveform itself, the WATER/HF DAMP bars feel flat rather than tactile hardware controls, and the bottom two material cards sit very tight against the tab bar.",
+      "option_b_biggest_gap": "A giant dark-gray marketing overlay ('EXPRESSIVE SOUND DESIGN ACROSS THREE DIMENSIONS') obscures roughly a quarter of the interface including the lower-left keyboard, reducing it to an App Store promo graphic rather than a clean live instrument screen."
+    },
+    {
+      "file": "r7_soundbox_iphone_light.png",
+      "winner": "B",
+      "reason": "Option B delivers a crisp, unobstructed warm-paper light-mode instrument screen with strong amber/bronze visual hierarchy and readable acoustic diagrams; Option A is dark-only and has a huge marketing text overlay blocking the bottom-left keyboard.",
+      "option_a_biggest_gap": "A massive yellow promotional banner covers the bottom-left keyboard and lower rack area, and the dark-only muted column tints feel heavy and fail to provide a light-mode presentation.",
+      "option_b_biggest_gap": "The looper text badge overlaps the tiny waveform graphic, the WATER/HF DAMP steppers look flat without hardware depth, and secondary micro-labels ('NRC 0.02 · 4k a=0.04') have faint contrast on the pale card fill."
+    },
+    {
+      "file": "r7_soundbox_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A shows an unobstructed, high-density two-column iPad acoustic dashboard combining Cistern, RT60 decay curves, Looper, XY Morph, and rotary knobs; Option B blocks nearly half of its playable keyboard with a giant promotional banner.",
+      "option_a_biggest_gap": "Severe vertical imbalance on the bottom-right column leaves a large empty black void below the L19-L24 drills row, while '#02 · Geneva Minute Repeater' clips at the right edge and the four bottom-left rotary knobs look relatively small and flat.",
+      "option_b_biggest_gap": "A huge marketing overlay ('AN IMMERSIVE MOOG SYNTHESIZER EXPERIENCE') obscures the lower-left keyboard, and the glowing neon 3D trajectory lines lack clear numeric acoustic telemetry."
+    },
+    {
+      "file": "r7_soundbox_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B renders a cohesive, unobstructed light-mode iPad workstation with sharp contrast across its RT60 charts, XY Morph pad, and metallic rotary controls; Option A is dark-only and obstructed by a massive pink promotional banner.",
+      "option_a_biggest_gap": "A huge marketing banner blocks the bottom-left keyboard, the screen is strictly dark-only with no light-mode support, and the busy neon-green orb grid lacks crisp instrumentation typography.",
+      "option_b_biggest_gap": "A large blank parchment void sits unused beneath the L19-L24 drill buttons in the right column, '#02 · Geneva Minute Repeater' is clipped on the right edge, and the small axis/NRC micro-labels have weak contrast on the light cards."
+    },
+    {
+      "file": "r7_dojo_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B is an unobstructed, purpose-built polyrhythm training screen with clear phase-rose telemetry, dual strike pads, stage tabs, and rotary knobs; Option A is defaced by a giant yellow marketing banner covering the lower-left keyboard.",
+      "option_a_biggest_gap": "A massive promotional overlay ('DYNAMIC SOUND-ALTERING EFFECTS AND ARPEGGIATOR') covers the lower-left keyboard and lower controls, while the muddy dark column tints feel dated and visually crowded.",
+      "option_b_biggest_gap": "The dual strike pads ('LEFT PAD' / 'RIGHT PAD') are vertically shallow for comfortable two-thumb rhythmic tapping on iPhone, the polar phase rose wastes horizontal space inside a wide card, and the four bottom rotary knobs feel small and flat."
+    },
+    {
+      "file": "r7_dojo_iphone_light.png",
+      "winner": "B",
+      "reason": "Option B provides a real, unobstructed warm-ivory light-mode polyrhythm interface with clean typographic hierarchy and complete controls; Option A is an artificially tilted, cropped 3D dark-mode marketing mockup.",
+      "option_a_biggest_gap": "The interface is tilted diagonally in 3D perspective and cropped on all four sides as a promotional graphic rather than a live screen, offers dark mode only, and uses tiny low-contrast transport icons.",
+      "option_b_biggest_gap": "The strike pads are shallow vertically with muted gray inner fill, the '9:8' ratio chip at the far right is overly faint, and micro-labels like '-90° EARLY' and 'STRIKES 0' are tight on mobile width."
+    },
+    {
+      "file": "r7_dojo_ipad_dark.png",
+      "winner": "B",
+      "reason": "Option B delivers an unobstructed two-column iPad polyrhythm and calibration workbench with real analytical feedback (phase rose, Murphy-Brier calibration, FSRS queue, strike pads, and rotary knobs); Option A blocks its lower-left keyboard with a giant promotional banner.",
+      "option_a_biggest_gap": "A massive pink marketing overlay obscures the lower-left keyboard, and the glowing 3D orb lacks clear numeric rhythmic or calibration readouts.",
+      "option_b_biggest_gap": "Large empty black voids sit below both columns (especially under 'Begin Stage 1 · Sync' on the bottom-left), the second card in both horizontal carousels ('4:3 Passamezzo Cross-Pulse' and 'Chopin & West African Cross-Pulse') awkwardly clips at the right edge, and dense statistical strings feel cramped."
+    },
+    {
+      "file": "r7_dojo_ipad_light.png",
+      "winner": "B",
+      "reason": "Option B presents a clean, unobstructed light-mode iPad polyrhythm workstation with legible calibration plots, crisp bronze highlights, and complete tactile controls; Option A is dark-only and marred by a giant yellow marketing banner.",
+      "option_a_biggest_gap": "A huge promotional banner covers the bottom-left keyboard, the UI is dark-only with muddy column colors, and small white-on-gray button labels lack refinement.",
+      "option_b_biggest_gap": "Noticeable unused parchment voids remain under both columns at the bottom, the second card in both right-column horizontal carousels clips at the right edge, and secondary micro-metrics ('S=0.0d · D=4.4 · REV 0', 'LCM 12 · H=1.58 bits') have weak contrast."
+    },
+    {
+      "file": "r7_vault_iphone_dark.png",
+      "winner": "B",
+      "reason": "Option B is a clean, unobstructed dark-mode mobile preset vault with structured search, category chips, active mechanism specs, and clear card hierarchy; Option A is a tilted, edge-cropped promotional render rather than a live interface.",
+      "option_a_biggest_gap": "Presented as an angled, cropped 3D promotional graphic with no device framing or preset library structure, making it unusable as a real mobile interface view.",
+      "option_b_biggest_gap": "Heavy top chrome (header, 5 action buttons, 4 sub-tabs, search bar, and 2 rows of category chips) plus an 'ACTIVE MECHANISM #01' card that duplicates '#01 Kyoto Tourbillon' right below it consumes almost the entire viewport, pushing '#02 Geneva Minute Repeater' into a clipped bottom edge."
+    },
+    {
+      "file": "r7_vault_iphone_light.png",
+      "winner": "A",
+      "reason": "Option A delivers a sharp, legible warm-paper light-mode preset browser with clear search, filtering, and horological metadata; Option B is a dark-only, unlabeled minimalist piano-roll grid with poor discoverability.",
+      "option_a_biggest_gap": "Excessive top header/filter chrome combined with duplicating '#01 Kyoto Tourbillon' in both the active hero card and the first list card leaves less than half the screen for browsing, cutting off '#02' at the bottom edge.",
+      "option_b_biggest_gap": "Strictly dark-mode only (no light theme), completely devoid of text labels or parameter readouts, and relies on cryptic colored triangles and note icons along the bottom edge."
+    },
+    {
+      "file": "r7_vault_ipad_dark.png",
+      "winner": "A",
+      "reason": "Option A offers an unobstructed, high-density two-column iPad preset vault with crisp typography, clear search/filter controls, and immediate visual status; Option B covers nearly a quarter of its interface with a giant yellow marketing banner.",
+      "option_a_biggest_gap": "The full-width 'ACTIVE MECHANISM #01' card wastes wide empty dark space on its right half while duplicating '#01 Kyoto Tourbillon' directly below it, and all visible preset cards look visually monotonous with identical small wireframe polygons.",
+      "option_b_biggest_gap": "A massive promotional text banner ('DYNAMIC SOUND-ALTERING EFFECTS AND ARPEGGIATOR') obscures the lower-left keyboard and lower controls, turning it into a marketing graphic."
+    },
+    {
+      "file": "r7_vault_ipad_light.png",
+      "winner": "A",
+      "reason": "Option A provides a genuine, high-contrast light-mode iPad vault browser with structured two-column density and clean active states; Option B is an angled, cropped dark-mode promotional render.",
+      "option_a_biggest_gap": "The full-width active hero banner leaves large unused white space on its upper-right side and redundantly duplicates '#01 Kyoto Tourbillon' immediately below it, while dense material subtitles inside narrow two-column cards feel slightly cramped.",
+      "option_b_biggest_gap": "Artificially tilted in 3D perspective and cropped at every edge as a dark-only marketing mockup rather than an actual light-mode iPad screen."
+    }
+  ],
+  "observatory_qa": [
+    {
+      "file": "observatory_iphone_dark.png",
+      "status": "pass",
+      "biggest_gap": "Top bar, '22/22 BENCH' single-line badge, smooth RK4 phase portrait curve, dark contrast, and full footer telemetry ('Terminal -42.01 s/d') all render cleanly without truncation; however, the phase portrait lacks numeric axis ticks/units and pushes the Chronometer Regulation Bench sliders completely below the initial iPhone fold."
+    },
+    {
+      "file": "observatory_iphone_light.png",
+      "status": "pass",
+      "biggest_gap": "Top bar, '22/22 BENCH' single-line badge, smooth deep-teal RK4 curve, warm-paper contrast, and complete footer metrics all pass cleanly; however, the phase portrait canvas has no coordinate grid or axis scale labels, and the interactive regulation sliders sit entirely below the fold."
+    },
+    {
+      "file": "observatory_ipad_dark.png",
+      "status": "fail",
+      "biggest_gap": "Although the top bar, single-line '22/22 BENCH' pill, smooth RK4/overcoil curves, dark contrast, and custom brass rectangular fader sliders all pass, the RK4 Limit-Cycle Phase Portrait footer truncates live metrology data to 'Terminal -42.0...' with an ellipsis, cutting off the full numeric value and its 's/d' unit."
+    },
+    {
+      "file": "observatory_ipad_light.png",
+      "status": "fail",
+      "biggest_gap": "Although the top bar, single-line '22/22 BENCH' pill, smooth curves, warm-ivory contrast, and custom bronze rectangular fader sliders all pass, the RK4 Limit-Cycle Phase Portrait footer suffers the same telemetry truncation ('Terminal -42.0...'), hiding the full rate reading and unit behind an ellipsis."
+    }
+  ]
+}

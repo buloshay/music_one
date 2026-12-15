@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Support — PolyBox: Horological Studio</title>
+  <meta name="description" content="User Guide, AUv3 Setup, CoreMIDI Routing, Seamless WAV/MIDI Export, and FAQ for PolyBox: Horological Studio on iPhone and iPad.">
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --surface: #fbf8f2;
+      --surface-elevated: #ffffff;
+      --border: #d8cebe;
+      --ink: #1e1b18;
+      --ink-muted: #5c544b;
+      --accent: #8c5a14;
+      --accent-soft: rgba(140, 90, 20, 0.10);
+      --teal: #1d6b61;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111215;
+        --surface: #181a1f;
+        --surface-elevated: #1f2229;
+        --border: #2c313b;
+        --ink: #f1ece3;
+        --ink-muted: #aba397;
+        --accent: #e0b05e;
+        --accent-soft: rgba(224, 176, 94, 0.12);
+        --teal: #62c4b4;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 22px;
+    }
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+    }
+    nav a.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    h1 {
+      margin: 6px 0 8px;
+      font-size: clamp(24px, 4vw, 32px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .tile {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .tile h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    .tile p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+    }
+    h3 { margin: 14px 0 6px; font-size: 16px; }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      background: var(--accent-soft);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <span class="badge">PolyBox · Horological Studio</span>
+        <nav aria-label="Primary Navigation">
+          <a href="./">Overview</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./support.html" class="active">Support &amp; FAQ</a>
+        </nav>
+      </div>
+      <h1>Technical Support &amp; User Guide</h1>
+      <p class="meta">
+        iOS &amp; iPadOS 17.0+ &nbsp;·&nbsp; Standalone App, AUv3 Instrument Plugin, CoreMIDI Matrix &amp; WidgetKit
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Six Integrated Acoustic Workbenches</h2>
+      <div class="grid">
+        <div class="tile">
+          <h3>01 · Kinetic Arena</h3>
+          <p>Launch physical marbles inside rotating polygonal, planetary gear, and magnetic escapements with bezel scrubbing and tilt gravity.</p>
+        </div>
+        <div class="tile">
+          <h3>02 · Modal Luthiery Lab</h3>
+          <p>Inspect 8-mode Chladni nodal plates, move strike (S) and pickup (P) crosshairs, and audition 24 calibrated tonewoods and metals.</p>
+        </div>
+        <div class="tile">
+          <h3>03 · Microtonal &amp; Forge</h3>
+          <p>Forge Euclidean E(k, n) star cavities, audition 5-Limit/7-Limit Tonnetz triads, and snap scales to Sethares dissonance minima.</p>
+        </div>
+        <div class="tile">
+          <h3>04 · Soundbox &amp; Looper</h3>
+          <p>Shape a Suikinkutsu water-drop cavern &amp; 8x8 FDN reverb, XY morph presets, and bounce seamless zero-crossing WAV + Format-1 MIDI.</p>
+        </div>
+        <div class="tile">
+          <h3>05 · Polyrhythm Dojo</h3>
+          <p>Practice cross-pulses (3:2 through 9:8) with circular phase coherence diagnostics, Brier confidence calibration, and FSRS v4.5.</p>
+        </div>
+        <div class="tile">
+          <h3>06 · Horology Vault</h3>
+          <p>Explore 48 curated mechanisms, 36 interactive physics drills, SHA-256 <code>.pbx</code> preset backups, and 5-channel CoreMIDI routing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>AUv3 Plugin, CoreMIDI &amp; File Workflows</h2>
+      <ul>
+        <li><strong>AUv3 Hosting (AUM, GarageBand, Logic Pro for iPad):</strong> Add an Audio Unit Instrument track and select <code>PolyBox: Horological Polyrhythm Studio</code> (manufacturer <code>PyBx</code>, type <code>aumu</code>). All 24 acoustic parameters expose host automation and full-state preset recall.</li>
+        <li><strong>5-Channel CoreMIDI Matrix:</strong> In <em>Horology Vault</em>, assign individual MIDI channels to Rotors 0–4, toggle velocity scaling, or connect external MIDI keyboards to trigger modal strikes or transpose the global root pitch.</li>
+        <li><strong>Seamless WAV &amp; Format-1 MIDI Export:</strong> In <em>Soundbox &amp; Looper</em>, pick <code>1 / 2 / 4 / 8 Bars</code> and <code>16-Bit</code>, <code>24-Bit</code>, or <code>32-Bit Float</code>, then tap <strong>Bounce WAV + MIDI</strong> to produce a zero-crossing loop bundle with Share Sheet export.</li>
+        <li><strong><code>.pbx</code> Preset Backups:</strong> Export and import SHA-256 &amp; CRC32 integrity-verified <code>.pbx</code> mechanism archives locally or through the iOS Files app.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Troubleshooting &amp; FAQ</h2>
+      <h3>No audio output on iPhone?</h3>
+      <p>Check the hardware Silent/Ring switch and system media volume, or verify <code>MutedRubber</code> edge mode is not active on all polygon walls in Kinetic Arena.</p>
+
+      <h3>Why does a preset backup show an integrity checksum error?</h3>
+      <p>PolyBox verifies every <code>.pbx</code> archive with CRC32 and SHA-256 checksums before loading; corrupted or truncated files are rejected safely without crashing.</p>
+
+      <h3>How do Home Screen widgets stay updated?</h3>
+      <p>Widgets read from the offline local App Group container (<code>group.com.polybox.horology.shared</code>) whenever you adjust mechanisms or finish Dojo drills. No internet connection is ever used.</p>
+    </section>
+
+    <section class="card">
+      <h2>Privacy &amp; Compliance</h2>
+      <p>
+        PolyBox collects zero user data and embeds zero third-party analytics or network trackers. Read the full
+        <a href="./privacy.html">PolyBox Privacy Policy</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 PolyBox Horology Studio &nbsp;·&nbsp; <a href="./">Overview</a> &nbsp;·&nbsp; <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
